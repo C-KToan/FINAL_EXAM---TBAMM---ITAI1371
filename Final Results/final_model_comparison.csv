@@ -1,0 +1,11 @@
+,Validation,Validation,Validation,Validation,Validation,Test,Test,Test,Test,Test
+,Accuracy,Churn Precision,Churn Recall,Churn F1,ROC-AUC,Accuracy,Churn Precision,Churn Recall,Churn F1,ROC-AUC
+Model,,,,,,,,,,
+Logistic Regression,0.7428,0.51,0.7417,0.6044,0.8292,0.7718,0.5578,0.6805,0.6131,0.8291
+Decision Tree,0.734,0.4986,0.7208,0.5894,0.8106,0.7696,0.5556,0.6639,0.6049,0.8055
+Random Forest,0.7075,0.4691,0.7917,0.5891,0.8259,0.7398,0.507,0.7552,0.6067,0.8273
+Gradient Boosting,0.7517,0.5234,0.7,0.5989,0.8367,0.7927,0.5993,0.6639,0.6299,0.8301
+K-Nearest Neighbors,0.6943,0.4534,0.75,0.5651,0.7837,0.72,0.4817,0.7095,0.5738,0.7828
+Support Vector Classifier,0.7329,0.4972,0.7292,0.5912,0.8244,0.763,0.5428,0.6846,0.6055,0.8204
+Voting (average of best 3),0.7417,0.5091,0.7,0.5895,0.8349,0.7894,0.5912,0.6722,0.6291,0.8323
+Bayesian (BMA of best 3),0.7428,0.5106,0.7042,0.5919,0.8367,0.7894,0.5906,0.6763,0.6306,0.8334
